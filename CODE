@@ -1,0 +1,34 @@
+PREPARE-A-CALENDAR-FOR-THE-YEAR-2026
+
+#include <stdio.h>
+
+// Function to get the name of the month
+const char* getMonthName(int month)                                                       
+{
+    const char* months[] = {
+        "January", "February", "March", "April", "May", "June",
+        "July", "August", "September", "October", "November", "December"
+    };
+    return months[month];
+}
+
+// Function to get the number of days in a month for 2026 (Non-leap year)
+int getDaysInMonth(int month) {
+    // January is 0, February is 1, etc.
+    int days[] = {31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31};
+    return days[month];
+}
+
+int main()
+{
+    int year = 2026;
+    
+    // January 1st, 2026 is a Thursday. 
+    // Codes: 0 = Sun, 1 = Mon, 2 = Tue, 3 = Wed, 4 = Thu, 5 = Fri, 6 = Sat
+    int startDay = 4; 
+
+    printf("=====================================\n");
+    printf("            CALENDAR %d              \n", year);
+    printf("=====================================\n\n");
+
+    // Loop through all 12
